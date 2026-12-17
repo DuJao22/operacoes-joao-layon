@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: operacoes-joao-layon-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    healthCheckPath: /health
+    envVars:
+      - key: OPERACOES_TOKEN
+        sync: false
+      - key: SQLITECLOUD_CONNECTION_STRING
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
