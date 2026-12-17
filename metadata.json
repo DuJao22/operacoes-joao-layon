@@ -1,0 +1,8 @@
+{
+  "name": "Usina Operacional 3D",
+  "description": "Painel industrial 3D interativo para operação digital de 6 frentes, pipeline de conversão e rotina operacional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
